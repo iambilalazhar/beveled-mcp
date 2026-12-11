@@ -13,8 +13,8 @@ Beveled has two studios:
 
 1. If you haven't yet, call `list_mockup_options` once and pick ids from it. Never guess template or device ids.
 2. Get the screen:
-   - A file or URL the user gave you → `create_mockup`.
-   - A public webpage → `capture_page_mockup`. The hosted connector cannot access local files or localhost; use the local MCP package for those inputs. Use `viewport: "phone"` for mobile layouts, `"laptop"` for web apps, and `full_page: true` for long pages.
+   - A public media URL, data URL, or supported attachment download URL the user gave you → `create_mockup`.
+   - A public webpage → `capture_page_mockup`. The hosted connector cannot access local file paths or localhost URLs. Use `viewport: "phone"` for mobile layouts, `"laptop"` for web apps, and `full_page: true` for long pages.
    - Several app screens with one design → `create_app_store_set`.
    - A collection of work (portfolio pieces, renders, clips) → `create_showreel`. Default template `viewfinder`; `darkroom`, `turntable`, `gallery-walk` and `negative` are other Studio originals. Use `1080x1350` for Instagram, `1080x1920` for Reels/Stories, `1920x1080` for headers.
 3. Check the preview image that comes back. If the device is too big or too small use `zoom`; if the copy is too long, shorten the headline; then render again.
